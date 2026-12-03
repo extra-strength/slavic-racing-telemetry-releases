@@ -1,4 +1,6 @@
-# Slavic Racing Telemetry
+# Dangerous Racing Coach
+
+by Slanted Forehead Telemetry
 
 A Windows app that runs quietly in the system tray, records your laps from iRacing or Ams2 in the background, and uploads them when you are online.
 
@@ -26,7 +28,7 @@ Right-click the tray icon and choose **Copy error details**, then paste the text
 
 ## Uninstall
 
-Windows Settings, Apps, Installed apps, Slavic Racing Telemetry, Uninstall. For a completely clean reinstall, also delete the folder `%APPDATA%\Slavic Racing Telemetry`.
+Windows Settings, Apps, Installed apps, Dangerous Racing Coach, Uninstall. For a completely clean reinstall, also delete the folder `%APPDATA%\Dangerous Racing Coach`.
 
 ---
 Installers are published here by CI. No source code lives in this repo.
