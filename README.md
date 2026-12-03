@@ -1,3 +1,32 @@
-# Slavic Racing Telemetry releases
+# Slavic Racing Telemetry
 
-Public release feed for the desktop app auto-updater. Installers are published here by CI. No source code lives in this repo.
+A Windows app that runs quietly in the system tray, records your laps from iRacing or Ams2 in the background, and uploads them when you are online.
+
+## Install (about 2 minutes)
+
+1. Open the [latest release](https://github.com/extra-strength/slavic-racing-telemetry-releases/releases/latest) and download the file ending in `-Setup-x.y.z.exe`.
+2. Double-click it. If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**. This appears because the installer is not code-signed yet.
+3. The app starts in the system tray (bottom-right, near the clock; click the ^ arrow if you do not see it). A short Ams2 guide opens the first time.
+4. Click the tray icon and choose **Open dashboard**. Enter your email, then the one-time code that is emailed to you. You stay signed in.
+5. In **Settings**, paste your own OpenAI key if you want voice coaching.
+
+## Everyday use
+
+- Start iRacing (or Ams2). The tray menu shows which sim was detected. Drive laps; clean laps are recorded and uploaded automatically. Out-laps and in-laps are skipped.
+- **Open overlays**, **Status** and **Check for updates** are in the tray menu. Closing the dashboard window keeps recording running.
+- Updates download automatically and ask you to restart.
+
+## Ams2 only
+
+Ams2 needs the free CREST2 bridge running while you play. The tray menu item **AMS2 setup help** walks you through it.
+
+## If something goes wrong
+
+Right-click the tray icon and choose **Copy error details**, then paste the text to whoever is supporting you.
+
+## Uninstall
+
+Windows Settings, Apps, Installed apps, Slavic Racing Telemetry, Uninstall. For a completely clean reinstall, also delete the folder `%APPDATA%\Slavic Racing Telemetry`.
+
+---
+Installers are published here by CI. No source code lives in this repo.
