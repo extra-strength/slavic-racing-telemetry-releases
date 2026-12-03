@@ -30,3 +30,7 @@ Windows Settings, Apps, Installed apps, Slavic Racing Telemetry, Uninstall. For 
 
 ---
 Installers are published here by CI. No source code lives in this repo.
+
+## Error reports
+
+To help fix bugs quickly, the app sends a small error report (app version, Windows version, sim, the error text and the last few log lines) when something goes wrong and you are signed in. No lap or telemetry data is included. Turn it off any time: right-click the tray icon and untick "Send error reports (helps fix bugs)".
