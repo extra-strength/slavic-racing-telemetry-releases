@@ -6,7 +6,7 @@ A Windows app that runs quietly in the system tray, records your laps from iRaci
 
 1. Open the [latest release](https://github.com/extra-strength/slavic-racing-telemetry-releases/releases/latest) and download the file ending in `-Setup-x.y.z.exe`.
 2. Double-click it. If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**. This appears because the installer is not code-signed yet.
-3. The app starts in the system tray (bottom-right, near the clock; click the ^ arrow if you do not see it). A short Ams2 guide opens the first time.
+3. The app starts in the system tray (bottom-right, near the clock; click the ^ arrow if you do not see it). 
 4. Click the tray icon and choose **Open dashboard**. Enter your email, then the one-time code that is emailed to you. You stay signed in.
 5. In **Settings**, paste your own OpenAI key if you want voice coaching.
 
@@ -18,7 +18,7 @@ A Windows app that runs quietly in the system tray, records your laps from iRaci
 
 ## Ams2 only
 
-Ams2 needs the free CREST2 bridge running while you play. The tray menu item **AMS2 setup help** walks you through it.
+No extra program is needed: the app reads Ams2 directly. Turn on one setting inside the game, once: Options > System > Shared Memory = "Project CARS 2". The tray menu item AMS2 setup help repeats this, and the app reminds you if Ams2 is running but sharing nothing.
 
 ## If something goes wrong
 
